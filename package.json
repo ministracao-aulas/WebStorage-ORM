@@ -1,0 +1,29 @@
+{
+    "name": "webstorage-orm",
+    "version": "1.0.0",
+    "description": "Another Storage ORM",
+    "keywords": [
+        "orm",
+        "storage",
+        "sample"
+    ],
+    "homepage": "https://github.com/ministracao-aulas/WebStorage-ORM#readme",
+    "bugs": {
+        "url": "https://github.com/ministracao-aulas/WebStorage-ORM/issues"
+    },
+    "repository": {
+        "type": "git",
+        "url": "git+https://github.com/ministracao-aulas/WebStorage-ORM.git"
+    },
+    "license": "MIT",
+    "author": "",
+    "type": "module",
+    "main": "index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1",
+        "style:fix": "prettier -w --config ./.prettierrc ."
+    },
+    "devDependencies": {
+        "prettier": "^3.6.2"
+    }
+}
